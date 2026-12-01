@@ -1,7 +1,5 @@
 ## Hi there 👋
-<p align="center">
-<img width="397" height="498" alt="sc" src="https://github.com/user-attachments/assets/c5eaef0e-ba6a-4e63-8d10-aa1bd58721e9" />
-</p>
+
 <!--
 **adelpourmand/adelpourmand** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
